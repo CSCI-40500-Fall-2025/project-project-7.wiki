@@ -11,10 +11,10 @@ The logging console that we chose was Sentry. It was a free source for us to use
 https://github.com/CSCI-40500-Fall-2025/project-project-7/actions/runs/19542038744/job/55950730617
 
 ### Permalinks to logging statements
-https://github.com/CSCI-40500-Fall-2025/project-project-7/blob/6a72d145d5bb7fc1ad2b462958f8d9e5c37bd047/src/app/usercredentials/signup/page.tsx
-https://github.com/CSCI-40500-Fall-2025/project-project-7/blob/6a72d145d5bb7fc1ad2b462958f8d9e5c37bd047/src/app/usercredentials/signup/inputValidation.tsx
-https://github.com/CSCI-40500-Fall-2025/project-project-7/blob/6a72d145d5bb7fc1ad2b462958f8d9e5c37bd047/src/app/usercredentials/login/page.tsx
-https://github.com/CSCI-40500-Fall-2025/project-project-7/blob/6a72d145d5bb7fc1ad2b462958f8d9e5c37bd047/src/app/courseLesson/page.tsx
+* https://github.com/CSCI-40500-Fall-2025/project-project-7/blob/6a72d145d5bb7fc1ad2b462958f8d9e5c37bd047/src/app/usercredentials/signup/page.tsx
+* https://github.com/CSCI-40500-Fall-2025/project-project-7/blob/6a72d145d5bb7fc1ad2b462958f8d9e5c37bd047/src/app/usercredentials/signup/inputValidation.tsx
+* https://github.com/CSCI-40500-Fall-2025/project-project-7/blob/6a72d145d5bb7fc1ad2b462958f8d9e5c37bd047/src/app/usercredentials/login/page.tsx
+* https://github.com/CSCI-40500-Fall-2025/project-project-7/blob/6a72d145d5bb7fc1ad2b462958f8d9e5c37bd047/src/app/courseLesson/page.tsx
 
 ### URL of logging console
 https://huntercollege.sentry.io/insights/projects/javascript-nextjs/?cursor=1%3A0%3A0&issuesType=all&page=1&project=4510393761595392
