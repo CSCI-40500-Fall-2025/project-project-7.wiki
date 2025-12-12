@@ -13,5 +13,5 @@ To integrate the component into our application, we simply added another functio
 ### Permalink to file where we implemented the enhance machine learning 
 https://github.com/CSCI-40500-Fall-2025/project-project-7/blob/30d8d7bd9a40fc5a554b36810f7478d9409a64a8/src/app/courseLesson/questions/review.tsx
 
-# Challenges in integrating the component
+## Challenges in integrating the component
 One big challenge that we faced was with information being passed around different components. We had a lot of trouble passing data around to ensure the gemini would generate a set of questions that was related to the current topic that the user was on.
